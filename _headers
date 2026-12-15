@@ -1,2 +1,2 @@
 /*
-  Content-Security-Policy: script-src 'self'
+  Content-Security-Policy: script-src https://avalkor.com.br/page.js https://avalkor.com.br/contact.js https://www.avalkor.com.br/page.js https://www.avalkor.com.br/contact.js https://avalkor-landingpage.netlify.app/page.js https://avalkor-landingpage.netlify.app/contact.js
